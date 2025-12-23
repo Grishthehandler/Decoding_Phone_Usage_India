@@ -1,0 +1,13 @@
+# Virtual environment
+decoding_phone_usage/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
